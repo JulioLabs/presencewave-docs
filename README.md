@@ -1,5 +1,7 @@
 # PresenceWave Docs
 
+> **Archived.** This repository is no longer used. PresenceWave's documentation now lives at [presencewave.com/docs](https://presencewave.com/docs/), and docs.presencewave.com is no longer served from here.
+
 User documentation for PresenceWave, published at **https://docs.presencewave.com**.
 
 A Hugo site with its own small layout (no theme). Every push to `main` builds it and deploys it to GitHub Pages (`.github/workflows/hugo.yml`); `static/CNAME` holds the custom domain.
