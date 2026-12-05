@@ -21,3 +21,7 @@ hugo --minify         # build into public/
 ## Search engines
 
 `noindex = true` in `hugo.toml` keeps the site out of search results while it's a skeleton. Set it to `false` when the first real pages are published.
+
+## License
+
+Proprietary. Copyright (c) 2026 Julio Labs (OPC) Pvt Ltd. All rights reserved. This code and content are not open source and may not be copied, modified or reused; see [LICENSE](LICENSE).
